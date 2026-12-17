@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Agent_Activity (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Agent_Activity (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
